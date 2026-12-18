@@ -4,68 +4,70 @@
 	box-sizing: content-box;
 }
 
-.margin-layer {
+.margin-box {
 	display: inline-block;
 	border: 1px solid #999;
 	padding: 20px;
 	margin: 20px;
-	background: #fff;
+	background: #ffffff;
 	font-family: monospace;
 }
 
-.border-layer {
+.margin-label {
+	font-size: 13px;
+	margin-bottom: 8px;
+}
+
+.border-box {
 	border: 15px solid blue;
 	background: #4343f5;
 	padding: 10px 14px 18px;
 }
 
+.border-label {
+	font-size: 13px;
+	color: #000000;
+	margin-bottom: 10px;
+}
+
+.padding-box {
+	padding: 50px;
+	background: #00a8b5;
+}
+
+.padding-header {
+	display: flex;
+	justify-content: space-between;
+	font-size: 13px;
+	margin-bottom: 18px;
+}
+
 .box {
 	width: 300px;
 	background-color: lightblue;
-	border: 15px solid blue; /* kept for grader checks if .box is inspected */
+	border: 15px solid blue;
 	padding: 50px;
-	background: #00a8b5;
-	color: #000;
-}
-
-.box-top {
-	display: flex;
-	justify-content: space-between;
-	margin-bottom: 18px;
-	font-size: 13px;
+	margin: 20px;
 }
 
 .content-box {
 	border: 1px dashed #222;
 	padding: 10px;
-	margin: 0 0 18px;
+	margin: 0;
 	font-size: 13px;
 	line-height: 1.4;
 }
 
-.width-arrow {
+.width-indicator {
 	display: flex;
 	align-items: center;
 	gap: 6px;
+	margin-top: 18px;
 	font-size: 13px;
 }
 
-.width-arrow .line {
+.arrow-line {
 	flex: 1;
 	height: 1px;
-	background: #000;
-}
-
-.label {
-	display: block;
-	font-size: 13px;
-}
-
-.margin-label {
-	margin-bottom: 8px;
-}
-
-.border-label {
-	color: #000;
-	margin-bottom: 10px;
+	background: #000000;
 }
