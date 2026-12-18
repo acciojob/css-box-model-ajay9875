@@ -9,9 +9,9 @@ body {
 	background: #ffffff;
 }
 
+/* Outer diagram frame only — no margin here */
 .margin-box {
 	display: inline-block;
-	margin: 20px;
 	padding: 20px;
 	border: 1px solid #999999;
 	background: #ffffff;
@@ -19,19 +19,20 @@ body {
 
 .margin-label {
 	font-size: 13px;
-	margin-bottom: 15px;
+	margin-bottom: 10px;
 }
 
-/* Main box holds ONLY the required box-model properties */
+/* All required box-model properties directly on .box */
 .box {
 	width: 300px;
 	background-color: lightblue;
 	border: 15px solid blue;
 	padding: 50px;
+	margin: 20px;
 	position: relative;
 }
 
-/* Text placed directly on/at the blue border */
+/* Sits directly on the 15px blue border */
 .border-label {
 	position: absolute;
 	top: -15px;
