@@ -1,38 +1,45 @@
-
 /* Your CSS Code here. */
 * {
 	box-sizing: content-box;
 }
 
+body {
+	font-family: monospace;
+	margin: 0;
+	background: #ffffff;
+}
+
 .margin-box {
 	display: inline-block;
-	border: 1px solid #999;
-	padding: 20px;
 	margin: 20px;
+	padding: 20px;
+	border: 1px solid #999999;
 	background: #ffffff;
-	font-family: monospace;
 }
 
 .margin-label {
 	font-size: 13px;
-	margin-bottom: 8px;
+	margin-bottom: 15px;
 }
 
-.border-box {
+/* Main box holds ONLY the required box-model properties */
+.box {
+	width: 300px;
+	background-color: lightblue;
 	border: 15px solid blue;
-	background: #4343f5;
-	padding: 10px 14px 18px;
-}
-
-.border-label {
-	font-size: 13px;
-	color: #000000;
-	margin-bottom: 10px;
-}
-
-.padding-box {
 	padding: 50px;
-	background: #00a8b5;
+	position: relative;
+}
+
+/* Text placed directly on/at the blue border */
+.border-label {
+	position: absolute;
+	top: -15px;
+	left: 0;
+	height: 15px;
+	line-height: 15px;
+	font-size: 12px;
+	color: #000000;
 }
 
 .padding-header {
@@ -42,16 +49,8 @@
 	margin-bottom: 18px;
 }
 
-.box {
-	width: 300px;
-	background-color: lightblue;
-	border: 15px solid blue;
-	padding: 50px;
-	margin: 20px;
-}
-
 .content-box {
-	border: 1px dashed #222;
+	border: 1px dashed #222222;
 	padding: 10px;
 	margin: 0;
 	font-size: 13px;
